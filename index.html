@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match Quest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Header: Stats -->
+        <header class="stats-panel glass-panel">
+            <div class="character-stats player-stats">
+                <h2>Knight (You)</h2>
+                <div class="health-bar-container">
+                    <div class="health-bar" id="player-health-bar"></div>
+                    <span class="health-text" id="player-health-text">100/100</span>
+                </div>
+            </div>
+            <div class="level-indicator">
+                <h3 id="level-text">Level 1</h3>
+                <p id="status-message">Match 2 cards!</p>
+            </div>
+            <div class="character-stats enemy-stats">
+                <h2 id="enemy-name">Goblin</h2>
+                <div class="health-bar-container">
+                    <div class="health-bar" id="enemy-health-bar"></div>
+                    <span class="health-text" id="enemy-health-text">50/50</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Board -->
+        <main class="board-container">
+            <div id="card-grid" class="card-grid">
+                <!-- Cards will be injected here by JS -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div id="overlay" class="overlay hidden">
+        <div class="modal glass-panel">
+            <h1 id="modal-title">Victory!</h1>
+            <p id="modal-desc">You have defeated the enemy.</p>
+            <button id="modal-btn" class="btn">Next Level</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
