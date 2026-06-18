@@ -289,3 +289,14 @@ body {
 .btn:active {
     transform: translateY(1px);
 }
+
+.version-badge {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-color);
+    z-index: 10;
+}
